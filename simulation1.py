@@ -1,0 +1,1 @@
+print("hello, my name is seth and im goated")
